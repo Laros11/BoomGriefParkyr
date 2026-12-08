@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10111a">
+  <title>BoomGriefParkyr</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="mark">BG</span><div><b>BoomGriefParkyr</b><small>HOSTING CONTROL CENTER</small></div></div>
+      <button id="logout" class="ghost hidden">Выйти</button>
+    </header>
+
+    <section id="login" class="login card">
+      <p class="eyebrow">ADMIN ACCESS</p>
+      <h1>Вход в панель</h1>
+      <p class="muted">Авторизуйся, чтобы открыть управление хостингом.</p>
+      <form id="loginForm">
+        <label for="password">Пароль администратора</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button class="primary" type="submit">Войти</button>
+        <p id="loginError" class="error"></p>
+      </form>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <div class="welcome">
+        <div><p class="eyebrow">CONTROL CENTER</p><h1>Управление сервером</h1><p class="muted">Hosting-Minecraft.pro · сервер e2265d40</p></div>
+        <span id="connection" class="pill">Проверка подключения…</span>
+      </div>
+      <div class="grid">
+        <article class="tile"><span>⌘</span><h2>Консоль</h2><p>Логи и команды сервера</p><button data-section="console">Открыть</button></article>
+        <article class="tile"><span>▦</span><h2>Плагины</h2><p>Список и управление плагинами</p><button data-section="plugins">Открыть</button></article>
+        <article class="tile"><span>⇄</span><h2>Порты</h2><p>Выделенные сетевые порты</p><button data-section="ports">Открыть</button></article>
+        <article class="tile"><span>▤</span><h2>Файлы</h2><p>Файлы и конфигурации</p><button data-section="files">Открыть</button></article>
+        <article class="tile"><span>◷</span><h2>Резервные копии</h2><p>Создание и просмотр бэкапов</p><button data-section="backups">Открыть</button></article>
+        <article class="tile"><span>⚙</span><h2>Настройки</h2><p>Параметры сервера</p><button data-section="settings">Открыть</button></article>
+      </div>
+      <p id="notice" class="notice">Панель готова. Для реального управления нужно подключить официальный API хостинга.</p>
+    </section>
+    <footer> BoomGriefParkyr <span>•</span> Private server management</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
